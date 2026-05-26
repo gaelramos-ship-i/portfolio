@@ -1,0 +1,105 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/* Général */
+*{
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+
+:root{
+    --playfair-display: "Playfair Display", serif;
+    --max-width: 1536px;
+    --white: #FFFFFFF2;
+    --dark-blue: #2D3047;
+    --dark-green: #419D78;
+    --grey: #D1D5DB;
+    --transition: 0.3s ease-out;
+}
+
+a{
+    text-decoration: none;
+    color: var(--dark-blue);
+    transition: var(--transition);
+}
+
+a:hover{
+    color: var(--dark-green);
+    transition: var(--transition);
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+/* Header */
+header{
+    max-width: var(--max-width);
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10px;
+    align-items: center;
+}
+
+#burger{
+    display: none;
+}
+
+header nav ul{
+    display: flex;
+    gap: 40px;
+}
+
+header h1{
+    font-family: var(--playfair-display);
+    font-size: 24px;
+}
+
+/* Footer */
+footer{
+    background: var(--dark-blue);
+}
+
+footer>div{
+    max-width: var(--max-width);
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 10px;
+}
+
+footer>div h2{
+    font-family: var(--playfair-display);
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+footer>div a p{
+    color: var(--grey);
+}
+
+footer ul{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+}
+
+footer ul a{
+    text-align: right;
+    color: var(--white);
+}
+
+footer i{
+    font-size: 20px;
+    background: #FFFFFF1A;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+footer>div div p{
+    color: var(--grey);
+    margin-top: 20px;
+}
