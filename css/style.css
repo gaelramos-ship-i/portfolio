@@ -2,39 +2,57 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
 /* Général */
-*{
+* {
     margin: 0;
     font-family: "Inter", sans-serif;
 }
 
-:root{
+:root {
     --playfair-display: "Playfair Display", serif;
     --max-width: 1536px;
     --white: #FFFFFFF2;
     --dark-blue: #2D3047;
     --dark-green: #419D78;
     --grey: #D1D5DB;
+    --beige: #F9FAFB;
     --transition: 0.3s ease-out;
 }
 
-a{
+a {
     text-decoration: none;
     color: var(--dark-blue);
     transition: var(--transition);
 }
 
-a:hover{
+a:hover {
     color: var(--dark-green);
     transition: var(--transition);
 }
 
-ul{
+ul {
     list-style: none;
     padding: 0;
 }
 
+.btn {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    color: var(--white);
+    transition: var(--transition);
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    transition: var(--transition);
+}
+
 /* Header */
-header{
+header {
+    background: var(--beige);
+}
+
+header>div {
     max-width: var(--max-width);
     margin: auto;
     display: flex;
@@ -43,26 +61,78 @@ header{
     align-items: center;
 }
 
-#burger{
+#burger {
     display: none;
 }
 
-header nav ul{
+header nav ul {
     display: flex;
     gap: 40px;
 }
 
-header h1{
+header h1 {
     font-family: var(--playfair-display);
     font-size: 24px;
 }
 
+/* Section 1 */
+.section1 {
+    background-image: url("../img/background-plant.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.section1>div {
+    background: linear-gradient(90deg, #2D3047E5 0%, #2D3047B2 50%, #2D304700 100%);
+}
+
+.section1>div>div {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 0 10px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.section1>div>div div {
+    width: 44%;
+}
+
+.section1>div>div div h2 {
+    font-family: var(--playfair-display);
+    font-size: 60px;
+    color: var(--white);
+}
+
+.section1>div div p:nth-last-child(3) {
+    font-size: 24px;
+    color: var(--white);
+}
+
+.section1>div div p:nth-last-child(2) {
+    color: var(--white);
+    margin: 20px 0;
+}
+
+.section1>div button {
+    background: var(--dark-green);
+}
+
+.section1>div img {
+    border-radius: 50%;
+    border: 1px solid var(--white);
+    width: 180px;
+}
+
 /* Footer */
-footer{
+footer {
     background: var(--dark-blue);
 }
 
-footer>div{
+footer>div {
     max-width: var(--max-width);
     margin: auto;
     display: flex;
@@ -71,35 +141,35 @@ footer>div{
     padding: 40px 10px;
 }
 
-footer>div h2{
+footer>div h2 {
     font-family: var(--playfair-display);
     color: var(--white);
     margin-bottom: 10px;
 }
 
-footer>div a p{
+footer>div a p {
     color: var(--grey);
 }
 
-footer ul{
+footer ul {
     display: flex;
     flex-direction: row-reverse;
     gap: 10px;
 }
 
-footer ul a{
+footer ul a {
     text-align: right;
     color: var(--white);
 }
 
-footer i{
+footer i {
     font-size: 20px;
     background: #FFFFFF1A;
     padding: 10px;
     border-radius: 50%;
 }
 
-footer>div div p{
+footer>div div p {
     color: var(--grey);
     margin-top: 20px;
 }
