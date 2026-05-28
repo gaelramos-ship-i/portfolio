@@ -72,9 +72,10 @@ header nav ul {
     gap: 40px;
 }
 
-header h1 {
+header>div>a {
     font-family: var(--playfair-display);
     font-size: 24px;
+    font-weight: 700;
 }
 
 /* Section 1 */
@@ -103,7 +104,7 @@ header h1 {
     width: 44%;
 }
 
-.section1>div>div div h2 {
+.section1>div>div div h1 {
     font-family: var(--playfair-display);
     font-size: 60px;
     color: var(--white);
@@ -459,4 +460,48 @@ footer>div div p {
     footer ul {
         justify-content: center;
     }
+}
+
+/* Page About */
+
+.section1-about{
+    max-width: var(--max-width);
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    padding: 40px 10px;
+}
+
+.section1-about img{
+    width: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.section1-about article>div{
+    display: flex;
+    gap: 10px;
+}
+
+.section1-about article>div:nth-last-child(1){
+    margin-bottom: 20px;
+}
+
+.section1-about h2,
+.section1-about h3{
+    font-family: var(--playfair-display);
+    margin-bottom: 10px;
+}
+
+.section1-about>div{
+    border: 1px solid;
+    padding: 20px;
+    border-radius: 20px;
+    background: #82c56c47;
+}
+
+.section1-about>div i{
+    font-size: 40px;
 }
