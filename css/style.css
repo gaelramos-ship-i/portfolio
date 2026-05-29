@@ -578,6 +578,10 @@ footer>div div p {
     gap: 10px;
 }
 
+.box-shadow{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
 @media screen and (max-width: 767px) {
     .contact-container>div {
         flex-direction: column;
