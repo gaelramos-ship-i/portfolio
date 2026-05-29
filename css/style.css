@@ -276,6 +276,12 @@ header>div>a {
     padding: 0 10px;
 }
 
+.section4 h1{
+    font-family: var(--playfair-display);
+    font-size: 35px;
+    padding: 50px 0 20px;
+}
+
 .section4 h2 {
     font-family: var(--playfair-display);
     font-size: 35px;
@@ -489,6 +495,7 @@ footer>div div p {
     margin-bottom: 20px;
 }
 
+.section1-about h1,
 .section1-about h2,
 .section1-about h3 {
     font-family: var(--playfair-display);
@@ -530,5 +537,41 @@ footer>div div p {
 
     #icons-container {
         grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Page Contact */
+
+.contact-container h2 {
+    padding: 0;
+}
+
+.contact-container {
+    max-width: 672px;
+    margin: 40px auto 60px;
+    background: var(--beige);
+    border-radius: 10px;
+    justify-content: space-evenly;
+    padding: 20px 10px;
+}
+
+.contact-container>div {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px 0;
+}
+
+
+.contact-element {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+@media screen and (max-width: 767px) {
+    .contact-container>div {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
     }
 }
